@@ -1,0 +1,36 @@
+# Python Virtual Environment
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Local Database
+main.db
+*.db
+
+# Log files and generated reports
+*.log
+analytics_report.txt
+demand_forecast.png
+
+# IDE / OS specific
+.vscode/
+.DS_Store
+.ipynb_checkpoints
+.claude/
+
+# Anaconda
+.conda
+.history
+
+# Original Data Archive
+archive/
+
+# Null file
+nul
+
+
+# Model files
+*.pkl
+failure_model.pkl

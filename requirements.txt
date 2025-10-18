@@ -1,0 +1,12 @@
+fastapi[all]
+uvicorn
+scikit-learn
+pandas
+joblib
+sqlalchemy
+apscheduler
+streamlit
+requests
+statsmodels
+matplotlib
+psycopg2-binary
